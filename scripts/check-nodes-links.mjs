@@ -23,7 +23,13 @@ for (const file of readdirSync(DIST).filter(f => f.endsWith('.html') && !RETIRED
 }
 
 const home = readFileSync(join(DIST, 'index.html'), 'utf8');
-home.split('\n').forEach((line, i) => { if (/refi-node-map/.test(line)) problems.push(`dist/index.html:${i + 1}: refi-node-map asset on the home page`); });
+// The 2024 map goes (image, pins, node data, node modal), but its stylesheet stays: it also sets the home page's
+// tokens and cards, and C6 changes nothing else on the page.
+home.split('\n').forEach((line, i) => {
+  if (/refi-node-map/.test(line) && !/<link rel="stylesheet" href="\.\/refi-node-map\/style\.css">/.test(line)) problems.push(`dist/index.html:${i + 1}: refi-node-map map asset on the home page`);
+});
+if (!/<link rel="stylesheet" href="\.\/refi-node-map\/style\.css">/.test(home)) problems.push('dist/index.html: the refi-node-map stylesheet is gone (it styles the whole home page; keep it)');
+if (/id="(?:mapPinsLanding|nodeModalLanding)"/.test(home)) problems.push('dist/index.html: the 2024 map pins or node modal are still there');
 if (!home.includes(`href="${NODES}"`)) problems.push(`dist/index.html: no link to ${NODES}`);
 
 // netlify.toml: a forced 301 from each old address, and no 200 rewrite left for them.
