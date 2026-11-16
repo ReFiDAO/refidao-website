@@ -11,20 +11,42 @@
 [build.environment]
   NODE_VERSION = "20"
 
+# The local nodes moved to their own site (refi-dao-os spec 2026-11-16-nodes-refidao-com C6). Forced, so the old
+# pages, still in dist/, are never served; listed first so no clean-URL rule takes these paths.
+[[redirects]]
+  from = "/local-nodes"
+  to = "https://nodes.refidao.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/local-nodes.html"
+  to = "https://nodes.refidao.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/network"
+  to = "https://nodes.refidao.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/network.html"
+  to = "https://nodes.refidao.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/network-v1.html"
+  to = "https://nodes.refidao.com/"
+  status = 301
+  force = true
+
 # Redirects for clean URLs
 [[redirects]]
   from = "/about"
   to = "/about.html"
-  status = 200
-
-[[redirects]]
-  from = "/local-nodes"
-  to = "/local-nodes.html"
-  status = 200
-
-[[redirects]]
-  from = "/network"
-  to = "/network.html"
   status = 200
 
 [[redirects]]
