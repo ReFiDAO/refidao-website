@@ -50,6 +50,7 @@ for (const file of pages) {
     if (!/>Sign in<\/a>/.test(actions)) fail(`${file}: door: the label must be exactly "Sign in"`);
   }
   if (/\blog ?in\b/i.test(html.replace(/<[^>]+>/g, ' '))) fail(`${file}: copy: says "log in"/"login" (say "Sign in")`);
+  if (!html.includes('<style>html, .cta-section, .join-inline { overflow-x: clip; }</style>')) fail(`${file}: phones: the root overflow clip is missing (the menu button goes off-screen)`);
   if (NOTION_ONBOARDING.test(html)) fail(`${file}: a Notion onboarding guide link is still there`);
   if (/until:|<!-- \/until -->/.test(html)) fail(`${file}: an until marker leaked into dist`);
   if (/[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z0-9.-]*[a-z]{2,}/.test(html.replace(/@(media|import|font-face|keyframes|supports)\b/g, ''))) fail(`${file}: public-only: an email address`);

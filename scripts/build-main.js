@@ -132,6 +132,10 @@ htmlFiles.forEach(file => {
   }
   if (/<!-- \/?until/.test(content)) throw new Error(`${file}: an unmatched until marker`);
 
+  // Phones: wide decorations (the CTA glow, the 2024 map pins) made the layout viewport ~495px, which pushed the
+  // menu button off-screen. Clip at the root. Inline, because /styles/* is cached immutable under unhashed names.
+  content = content.replace('</head>', '  <style>html, .cta-section, .join-inline { overflow-x: clip; }</style>\n</head>');
+
   // The Hub door: first in the bar's actions, last in the mobile menu
   if (DOOR === 'house') {
     content = content.replace(/(<div class="nav__actions">\s*)/, `$1<a href="${SIGN_IN_HREF}" class="btn btn-ghost btn-sm">Sign in</a>\n        `);
