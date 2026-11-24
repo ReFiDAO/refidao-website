@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open a Local Node - ReFi DAO</title>
+  <meta name="description" content="How to open a ReFi local node: what a node gets and gives, and the steps from the node form to the Steward Council's review.">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Open a Local Node - ReFi DAO">
+  <meta property="og:description" content="How to open a ReFi local node: what a node gets and gives, and the steps from the node form to the Steward Council's review.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://refidao.com/open-a-node">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body class="is-loading">
+  <!-- Source: refi-dao-os docs/network-resources/flows/01-open-a-local-node.md (L2). Edit the markdown first. -->
+  <div class="bg-noise"></div>
+  
+  <!-- NAVIGATION -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__container">
+      <a href="index.html" class="nav__logo">
+        <img src="../assets/logo-wordmark-white.svg" alt="ReFi DAO" class="nav__logo-img nav__logo-img--wordmark">
+      </a>
+      
+      <ul class="nav__menu">
+        <li class="nav__item">
+          <a href="about.html" class="nav__link">About</a>
+        </li>
+        <li class="nav__item">
+          <a href="local-nodes.html" class="nav__link">Local Nodes</a>
+        </li>
+        <li class="nav__item">
+          <a href="community.html" class="nav__link">Community</a>
+        </li>
+        <li class="nav__item">
+          <a href="resources-hub.html" class="nav__link">Resources</a>
+        </li>
+        <li class="nav__item">
+          <a href="#" class="nav__link">
+            Media
+            <svg class="nav__link-icon" viewBox="0 0 12 12" fill="none">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <div class="nav__dropdown">
+            <a href="https://blog.refidao.com" target="_blank" class="nav__dropdown-link nav__dropdown-link--external">ReFi Blog</a>
+            <a href="https://podcast.refidao.com" target="_blank" class="nav__dropdown-link nav__dropdown-link--external">ReFi Podcast</a>
+          </div>
+        </li>
+        <li class="nav__item">
+          <a href="https://hub.regencoordination.xyz/c/refi-dao/21" target="_blank" rel="noopener" class="nav__link nav__link--external">Forum</a>
+        </li>
+      </ul>
+      
+      <div class="nav__actions">
+        <a href="join-the-network.html" class="btn btn-primary btn-sm">Join the Network</a>
+      </div>
+      
+      <button class="nav__toggle" aria-label="Open menu">
+        <svg class="nav__toggle-icon" viewBox="0 0 24 24" fill="none">
+          <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </nav>
+  
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <div class="mobile-menu__header">
+      <a href="index.html" class="nav__logo">
+        <img src="../assets/logo-wordmark-white.svg" alt="ReFi DAO" class="nav__logo-img nav__logo-img--wordmark">
+      </a>
+      <button class="mobile-menu__close" aria-label="Close menu">×</button>
+    </div>
+    <nav class="mobile-menu__nav">
+      <a href="about.html" class="mobile-menu__link">About</a>
+      <a href="local-nodes.html" class="mobile-menu__link">Local Nodes</a>
+      <a href="community.html" class="mobile-menu__link">Community</a>
+      <a href="resources-hub.html" class="mobile-menu__link">Resources</a>
+      <a href="https://blog.refidao.com" target="_blank" class="mobile-menu__link">Media ↗</a>
+      <a href="https://hub.regencoordination.xyz/c/refi-dao/21" target="_blank" rel="noopener" class="mobile-menu__link">Forum ↗</a>
+    </nav>
+    <div class="mobile-menu__cta">
+      <a href="join-the-network.html" class="btn btn-primary">Join the Network</a>
+    </div>
+  </div>
+  
+  <!-- HERO SECTION -->
+  <header class="about-hero section section-lg" style="background: linear-gradient(to bottom, var(--color-bg), var(--color-bg-deep));">
+    <div class="container">
+      <span class="pill-badge fade-in-up">Local Nodes</span>
+      <h1 class="about-hero__title fade-in-up fade-in-delay-1">
+        Open a ReFi <span class="gradient-text">local node</span>
+      </h1>
+      <p class="about-hero__subtitle fade-in-up fade-in-delay-2">
+        A ReFi local node is a place-based community working on regeneration where its people live, and part of a global
+        network of nodes doing the same. Your node runs itself: your people, your decisions, your local work. The network
+        gives you a name people recognise, other nodes to learn from, and a voice in how ReFi DAO is run.
+      </p>
+      <div class="hero__actions fade-in-up fade-in-delay-3" style="margin-top: var(--space-6);">
+        <a href="https://tally.so/r/jaZYM4" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Fill in the Local Node form ↗</a>
+        <a href="https://hub.regencoordination.xyz/c/refi-dao/refi-local-nodes/22" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">Post on the forum ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- BEFORE YOU START -->
+  <section class="section" style="background: var(--color-bg-deep);">
+    <div class="container">
+      <div class="card-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));">
+        <div class="glass-card" data-animate style="padding: var(--space-6);">
+          <p style="margin: 0; color: var(--color-text-muted);"><strong style="color: var(--color-text);">Already part of another network?</strong> That's fine. A Greenpill chapter, for example, can also be a ReFi local node. Nothing stops a group from belonging to more than one network.</p>
+        </div>
+        <div class="glass-card" data-animate data-animate-delay="100" style="padding: var(--space-6);">
+          <p style="margin: 0; color: var(--color-text-muted);"><strong style="color: var(--color-text);">Is there already a node near you?</strong> Look on the <a href="https://nodes.refidao.com" style="color: var(--color-green);">Local Nodes explorer</a> first. If there is one, talk to them before you start a second.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GETS AND GIVES -->
+  <section class="section section-lg" style="background: var(--color-bg-deep);">
+    <div class="container">
+      <div class="section-header section-header--left" data-animate>
+        <span class="pill-badge pill-badge--green section-header__badge">The agreement</span>
+        <h2 class="section-header__title">What a node gets, and gives</h2>
+        <p class="section-header__subtitle">One agreement, signed by the node's lead. It's a shared commitment, not a legal partnership, and there are no dues.</p>
+      </div>
+      <div class="card-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));">
+        <div class="glass-card prose" data-animate style="padding: var(--space-6);">
+          <h3 style="margin-top: 0;">Your node gets</h3>
+          <ul>
+            <li>A non-exclusive licence to the ReFi name and brand</li>
+            <li>A listing on the Local Nodes explorer</li>
+            <li>Coordination channels, brand kits and toolkits</li>
+            <li>A voice in governance: node leads are network members, vote in Steward Council elections, and after six months as an active lead can stand for the Council</li>
+          </ul>
+        </div>
+        <div class="glass-card prose" data-animate data-animate-delay="100" style="padding: var(--space-6);">
+          <h3 style="margin-top: 0;">Your node commits to</h3>
+          <ul>
+            <li>The Community Covenant</li>
+            <li>Using the brand with care</li>
+            <li>A yearly report on how the node is doing (<a href="keep-your-node-active.html">Keep your node active</a>)</li>
+            <li>A suggested ~10% of grants the brand helped win, voluntary</li>
+          </ul>
+        </div>
+      </div>
+      <div class="prose" data-animate style="max-width: 800px; margin-top: var(--space-8);">
+        <p>Read both texts before you apply:</p>
+        <ul>
+          <li><a href="covenant.html">The Community Covenant</a></li>
+          <li><a href="local-node-agreement.html">The Local Node Membership Agreement</a></li>
+        </ul>
+        <p><strong style="color: var(--color-text);">About funding.</strong> ReFi DAO has no starting funds for new nodes right now. The funding pools that used to give new nodes a first grant have closed. Nodes can still take part in the funding rounds shared across the network, and many raise their own.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE STEPS -->
+  <section class="section section-lg">
+    <div class="container">
+      <div class="section-header section-header--left" data-animate>
+        <span class="pill-badge section-header__badge">Get started</span>
+        <h2 class="section-header__title">The steps</h2>
+      </div>
+      <ol class="card-grid" style="list-style: none; padding: 0; margin: 0;">
+        <li class="glass-card" data-animate style="padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3);">
+          <span class="pill-badge" style="align-self: flex-start;">1</span>
+          <h3 style="font-size: var(--text-xl); margin: 0;">Tell us about your node.</h3>
+          <p style="color: var(--color-text-muted); margin: 0;">Fill in the <a href="https://tally.so/r/jaZYM4" target="_blank" rel="noopener" style="color: var(--color-green);">Local Node form</a>: who you are, where, what you want the node to do, and your yes to the Covenant and the agreement.</p>
+        </li>
+        <li class="glass-card" data-animate data-animate-delay="100" style="padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3);">
+          <span class="pill-badge" style="align-self: flex-start;">2</span>
+          <h3 style="font-size: var(--text-xl); margin: 0;">Post your proposal on the forum.</h3>
+          <p style="color: var(--color-text-muted); margin: 0;">Start a topic in the <a href="https://hub.regencoordination.xyz/c/refi-dao/refi-local-nodes/22" target="_blank" rel="noopener" style="color: var(--color-green);">ReFi Local Nodes category</a> of the forum, using the template pinned there. It introduces your team and your place to the network, and anyone can ask questions or offer help.</p>
+        </li>
+        <li class="glass-card" data-animate data-animate-delay="200" style="padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3);">
+          <span class="pill-badge" style="align-self: flex-start;">3</span>
+          <h3 style="font-size: var(--text-xl); margin: 0;">The Steward Council reviews it.</h3>
+          <p style="color: var(--color-text-muted); margin: 0;">A steward replies on your forum topic and by email, with a yes, a no, or questions. Please wait for the reply before announcing the node as a ReFi local node.</p>
+        </li>
+        <li class="glass-card prose" data-animate style="padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3);">
+          <span class="pill-badge" style="align-self: flex-start;">4</span>
+          <h3 style="font-size: var(--text-xl); margin: 0;">Set up.</h3>
+          <p style="margin: 0;">Once you're approved, we:</p>
+          <ul style="margin-bottom: 0;">
+            <li>send you a welcome with the brand kit (logo and event templates to duplicate and make your own);</li>
+            <li>open your node's community group on Telegram (ReFi DAO creates and holds it, and hands you the keys to run it);</li>
+            <li>add you to the local node leads' group;</li>
+            <li>list your node on the Local Nodes explorer.</li>
+          </ul>
+          <p style="margin: 0;">You:</p>
+          <ul style="margin-bottom: 0;">
+            <li>introduce yourselves on the forum;</li>
+            <li>share your node's channels (socials, events calendar) so we can link them from your profile.</li>
+          </ul>
+        </li>
+        <li class="glass-card" data-animate data-animate-delay="100" style="padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3);">
+          <span class="pill-badge" style="align-self: flex-start;">5</span>
+          <h3 style="font-size: var(--text-xl); margin: 0;">Get going.</h3>
+          <p style="color: var(--color-text-muted); margin: 0;">Host something. Write down what you learn. Your first yearly report comes at the end of the year (<a href="keep-your-node-active.html" style="color: var(--color-green);">Keep your node active</a>).</p>
+        </li>
+      </ol>
+      <p data-animate style="margin-top: var(--space-8); color: var(--color-text-muted);">Questions? Ask in the forum category, or in the <a href="https://t.me/refidao" target="_blank" rel="noopener" style="color: var(--color-green);">ReFi DAO Telegram</a>.</p>
+    </div>
+  </section>
+
+  <!-- CLOSE -->
+  <section class="cta-section" style="overflow: hidden;">
+    <div class="cta-section__glow"></div>
+    <div class="cta-section__content container">
+      <h2 class="cta-section__title" data-animate>Let's grow 🌱</h2>
+      <div class="hero__actions" data-animate data-animate-delay="200">
+        <a href="https://tally.so/r/jaZYM4" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Fill in the Local Node form ↗</a>
+        <a href="join-the-network.html" class="btn btn-ghost btn-lg">Other ways to join</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__content">
+      <div class="footer__logo">
+        <img src="../assets/ReFi_Logomark.svg" alt="ReFi DAO" class="footer__logo-img">
+      </div>
+      <p class="footer__tagline">A network society to regenerate the earth</p>
+      
+      <nav class="footer__links">
+        <a href="about.html" class="footer__link">About</a>
+        <a href="local-nodes.html" class="footer__link">Local Nodes</a>
+        <a href="community.html" class="footer__link">Community</a>
+        <a href="resources-hub.html" class="footer__link">Resources</a>
+        <a href="https://blog.refidao.com" target="_blank" class="footer__link">Blog</a>
+        <a href="https://www.youtube.com/@refidao/" target="_blank" class="footer__link">Podcast</a>
+        <a href="https://hub.regencoordination.xyz/c/refi-dao/21" target="_blank" rel="noopener" class="footer__link">Forum</a>
+      </nav>
+      
+      <p class="footer__copyright">© 2026 ReFi DAO. All rights reserved.</p>
+    </div>
+  </footer>
+  
+  <!-- Scripts -->
+  <script type="module" src="../scripts/main.js"></script>
+</body>
+</html>
