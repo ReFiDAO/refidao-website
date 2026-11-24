@@ -54,6 +54,7 @@ for (const file of pages) {
   if (/\blog ?in\b/i.test(html.replace(/<[^>]+>/g, ' '))) fail(`${file}: copy: says "log in"/"login" (say "Sign in")`);
   if (/(?:href|src)="(?:\.\/|\.\.\/)(?:styles|assets|scripts)\//.test(html)) fail(`${file}: a relative asset path (breaks at a trailing-slash URL)`);
   if (!html.includes('<style>html, .cta-section, .join-inline { overflow-x: clip; }</style>')) fail(`${file}: phones: the root overflow clip is missing (the menu button goes off-screen)`);
+  if (/podcast\.refidao\.com/.test(html)) fail(`${file}: podcast.refidao.com has not resolved since Aug 2026 (data/assets.yaml)`);
   if (NOTION_ONBOARDING.test(html)) fail(`${file}: a Notion onboarding guide link is still there`);
   if (/until:|<!-- \/until -->/.test(html)) fail(`${file}: an until marker leaked into dist`);
   if (/[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z0-9.-]*[a-z]{2,}/.test(html.replace(/@(media|import|font-face|keyframes|supports)\b/g, ''))) fail(`${file}: public-only: an email address`);
