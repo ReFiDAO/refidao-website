@@ -40,5 +40,15 @@ for (const [from, to, code] of [
   const loc = r.location ? new URL(r.location, base + '/').href.replace(base, '') : null;
   if (r.status !== code || loc !== to) problems.push(`${from}: ${r.status} → ${loc} (want ${code} → ${to})`);
 }
+// Trailing-slash addresses: the page (after any redirect) answers 200 and its stylesheet resolves from there.
+for (const path of ['/open-a-node/', '/become-a-member/', '/covenant/', '/about/', '/join-the-network/']) {
+  const r = await fetch(base + path, { redirect: 'follow', headers: { 'user-agent': 'refidao-probe' } }); await sleep(150);
+  if (r.status !== 200) { problems.push(`${path}: ${r.status} after redirects`); continue; }
+  const css = (await r.text()).match(/<link rel="stylesheet" href="([^"]+)"/)?.[1];
+  if (!css) { problems.push(`${path}: no stylesheet link`); continue; }
+  const c = await fetch(new URL(css, r.url), { headers: { 'user-agent': 'refidao-probe' } }); await sleep(150);
+  if (c.status !== 200) problems.push(`${path}: its stylesheet ${new URL(css, r.url).pathname} answers ${c.status}`);
+}
+
 if (problems.length) { console.error(problems.join('\n')); console.error(`\n${problems.length} problem(s) on ${base}`); process.exit(1); }
 console.log(`probe ok: ${base}${NODES ? '' : ' (nodes redirects not checked)'}`);

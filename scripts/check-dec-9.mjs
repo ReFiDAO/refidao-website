@@ -52,6 +52,7 @@ for (const file of pages) {
     if (!/>Sign in<\/a>/.test(actions)) fail(`${file}: door: the label must be exactly "Sign in"`);
   }
   if (/\blog ?in\b/i.test(html.replace(/<[^>]+>/g, ' '))) fail(`${file}: copy: says "log in"/"login" (say "Sign in")`);
+  if (/(?:href|src)="(?:\.\/|\.\.\/)(?:styles|assets|scripts)\//.test(html)) fail(`${file}: a relative asset path (breaks at a trailing-slash URL)`);
   if (!html.includes('<style>html, .cta-section, .join-inline { overflow-x: clip; }</style>')) fail(`${file}: phones: the root overflow clip is missing (the menu button goes off-screen)`);
   if (NOTION_ONBOARDING.test(html)) fail(`${file}: a Notion onboarding guide link is still there`);
   if (/until:|<!-- \/until -->/.test(html)) fail(`${file}: an until marker leaked into dist`);

@@ -115,6 +115,10 @@ htmlFiles.forEach(file => {
   content = content.replace(/href="initiatives\.html#/g, 'href="/initiatives#');
   content = content.replace(/href="community\.html#/g, 'href="/initiatives#');
 
+  // Root-absolute asset paths, so a page reached as /open-a-node/ (trailing slash) still finds its CSS, images and
+  // scripts. The home page's ./refi-node-map/ links stay as they are (home is only ever served at /).
+  content = content.replace(/(href|src)="(?:\.\/|\.\.\/)(styles|assets|scripts)\//g, '$1="/$2/');
+
   // The role-flow pages (lane L2) and the join page, at clean URLs
   for (const page of ['become-a-member', 'open-a-node', 'start-an-initiative', 'keep-your-node-active', 'covenant', 'local-node-agreement', 'join-the-network']) {
     content = content.replace(new RegExp(`href="${page}\\.html(#[^"]*)?"`, 'g'), (_, hash = '') => `href="/${page}${hash}"`);
@@ -181,11 +185,11 @@ const notFoundPage = `<!DOCTYPE html>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Page Not Found - ReFi DAO</title>
-  <link rel="icon" href="./assets/favicon.png" type="image/png">
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles/main.css">
+  <link rel="stylesheet" href="/styles/main.css">
   <style>
     .error-page {
       min-height: 100vh;
