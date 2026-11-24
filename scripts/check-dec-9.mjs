@@ -26,6 +26,8 @@ const CALL_UNTIL = '2026-12-09T18:00:00Z';
 const SURVEY_UNTIL = '2026-12-16T23:59:59Z';
 const BANNER_PAGES = ['index.html', 'join-the-network.html'];
 // The old node pages are retired by L4's forced 301s once nodes-link-v2 lands; they still get the nav, so they count.
+// Wallet-shaped strings inside app.gardens.fund links are community pool contracts (the ratified node agreement
+// quotes one), not anyone's wallet; everything else that looks like a wallet fails.
 const FLOW_PATHS = ['become-a-member', 'open-a-node', 'start-an-initiative', 'keep-your-node-active', 'covenant', 'local-node-agreement'];
 const NOTION_ONBOARDING = /notion\.site\/(local-node-onboarding|Starting-a-ReFi-Network-Initiative)/;
 
@@ -54,7 +56,7 @@ for (const file of pages) {
   if (NOTION_ONBOARDING.test(html)) fail(`${file}: a Notion onboarding guide link is still there`);
   if (/until:|<!-- \/until -->/.test(html)) fail(`${file}: an until marker leaked into dist`);
   if (/[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z0-9.-]*[a-z]{2,}/.test(html.replace(/@(media|import|font-face|keyframes|supports)\b/g, ''))) fail(`${file}: public-only: an email address`);
-  if (/0x[0-9a-fA-F]{40}/.test(html)) fail(`${file}: public-only: a wallet address`);
+  if (/0x[0-9a-fA-F]{40}/.test(html.replace(/https:\/\/app\.gardens\.fund\/[^"\s<]*/g, ""))) fail(`${file}: public-only: a wallet address`);
 }
 
 for (const file of BANNER_PAGES) {
