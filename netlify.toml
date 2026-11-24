@@ -47,22 +47,51 @@
   to = "/resources-hub.html"
   status = 200
 
-# Onboarding links: the site's buttons point at /resources-hub/onboarding/*,
-# which only exists as Quartz content (content/), never built into this site.
-# Send them to the live pages until the Council decides the onboarding route.
+# The role-flow pages (refi-dao-os lane L2, flows in docs/network-resources/flows/), at clean URLs
+[[redirects]]
+  from = "/become-a-member"
+  to = "/become-a-member.html"
+  status = 200
+
+[[redirects]]
+  from = "/open-a-node"
+  to = "/open-a-node.html"
+  status = 200
+
+[[redirects]]
+  from = "/start-an-initiative"
+  to = "/start-an-initiative.html"
+  status = 200
+
+[[redirects]]
+  from = "/keep-your-node-active"
+  to = "/keep-your-node-active.html"
+  status = 200
+
+[[redirects]]
+  from = "/covenant"
+  to = "/covenant.html"
+  status = 200
+
+[[redirects]]
+  from = "/local-node-agreement"
+  to = "/local-node-agreement.html"
+  status = 200
+
+# The old onboarding addresses go to the flow pages. 302, not 301, until the Council settles the flows.
 [[redirects]]
   from = "/resources-hub/onboarding/network-member"
-  to = "/join-the-network"
+  to = "/become-a-member"
   status = 302
 
 [[redirects]]
   from = "/resources-hub/onboarding/local-node"
-  to = "https://refi-dao.notion.site/local-node-onboarding"
+  to = "/open-a-node"
   status = 302
 
 [[redirects]]
   from = "/resources-hub/onboarding/network-initiative"
-  to = "https://refi-dao.notion.site/Starting-a-ReFi-Network-Initiative-Onboarding-Guide-2aebf304370a81bb8fb7d80ca2257044"
+  to = "/start-an-initiative"
   status = 302
 
 [[redirects]]

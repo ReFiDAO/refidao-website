@@ -14,7 +14,13 @@
     { "source": "/about", "destination": "/about.html" },
     { "source": "/local-nodes", "destination": "/local-nodes.html" },
     { "source": "/community", "destination": "/community.html" },
-    { "source": "/resources-hub", "destination": "/resources-hub.html" }
+    { "source": "/resources-hub", "destination": "/resources-hub.html" },
+    { "source": "/become-a-member", "destination": "/become-a-member.html" },
+    { "source": "/open-a-node", "destination": "/open-a-node.html" },
+    { "source": "/start-an-initiative", "destination": "/start-an-initiative.html" },
+    { "source": "/keep-your-node-active", "destination": "/keep-your-node-active.html" },
+    { "source": "/covenant", "destination": "/covenant.html" },
+    { "source": "/local-node-agreement", "destination": "/local-node-agreement.html" }
   ],
   
   "headers": [

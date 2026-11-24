@@ -137,6 +137,49 @@
     </div>
   </header>
   
+  <!-- TAKE PART: the Dec 9 call, the survey, the way in (refi-dao-os lane L6). Dated blocks drop themselves. -->
+  <section class="section" style="background: var(--color-bg-deep);" aria-labelledby="take-part-title">
+    <div class="container">
+      <div class="section-header section-header--left">
+        <h2 id="take-part-title" class="section-header__title">Take part</h2>
+      </div>
+      <div class="card-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));">
+        <!-- until:2026-12-09T18:00:00Z -->
+        <div class="glass-card" style="padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3);" data-until="2026-12-09T18:00:00Z">
+          <span class="pill-badge" style="align-self: flex-start;">Wed Dec 9 · 16:00 UTC</span>
+          <h3 style="font-family: var(--font-heading); font-size: var(--text-xl); margin: 0;">End-of-year community call</h3>
+          <p style="color: var(--color-text-muted); margin: 0;">What happened this year, what the nodes told us, how to join or start a node, and open space to hear from you. Online, and everyone's welcome.</p>
+          <div style="margin-top: auto; padding-top: var(--space-2);">
+            <a href="https://luma.com/qc0hv9de" target="_blank" rel="noopener" class="btn btn-primary">Save your spot ↗</a>
+          </div>
+        </div>
+        <!-- /until -->
+        <!-- until:2026-12-16T23:59:59Z -->
+        <div class="glass-card" style="padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3);" data-until="2026-12-16T23:59:59Z">
+          <span class="pill-badge pill-badge--green" style="align-self: flex-start;">Open until Wed Dec 16</span>
+          <h3 style="font-family: var(--font-heading); font-size: var(--text-xl); margin: 0;">The local node survey</h3>
+          <p style="color: var(--color-text-muted); margin: 0;">We're checking in with everyone in the local nodes: active, quiet or wound down, and anyone who'd like to start something where they live. About 8 minutes, or a voice note in any language.</p>
+          <div style="margin-top: auto; padding-top: var(--space-2);">
+            <a href="https://tally.so/r/GeKZpj" target="_blank" rel="noopener" class="btn btn-primary">Answer the survey ↗</a>
+          </div>
+        </div>
+        <!-- /until -->
+        <div class="glass-card" style="padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3);">
+          <span class="pill-badge" style="align-self: flex-start;">Free, no wallet needed</span>
+          <h3 style="font-family: var(--font-heading); font-size: var(--text-xl); margin: 0;">Become a network member</h3>
+          <p style="color: var(--color-text-muted); margin: 0;">Network members are the network's base: the people who carry its values and have a say in how it's run.</p>
+          <div style="margin-top: auto; padding-top: var(--space-2);">
+            <a href="/become-a-member" class="btn btn-ghost">How to join →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    // Hide dated blocks once their time has passed, between builds (scripts/build-main.js drops them at build time)
+    document.querySelectorAll('[data-until]').forEach(function (el) { if (Date.now() >= Date.parse(el.getAttribute('data-until'))) el.remove(); });
+  </script>
+
   <!-- WHAT IS REFI SECTION -->
   <section class="section section-lg what-is-refi">
     <div class="container">
@@ -366,9 +409,9 @@
         Ready to get involved? Join the ReFi DAO community and start contributing to regenerative finance.
       </p>
       <div class="hero__actions" data-animate data-animate-delay="200">
-        <a href="https://refi-dao.notion.site/local-node-onboarding" target="_blank" rel="noopener" class="btn btn-primary">Start a Local Node</a>
-        <a href="https://refi-dao.notion.site/Starting-a-ReFi-Network-Initiative-Onboarding-Guide-2aebf304370a81bb8fb7d80ca2257044" target="_blank" rel="noopener" class="btn btn-ghost">Launch an Initiative</a>
-        <a href="/join-the-network" class="btn btn-ghost">Become a Member</a>
+        <a href="/open-a-node" class="btn btn-primary">Start a Local Node</a>
+        <a href="/start-an-initiative" class="btn btn-ghost">Launch an Initiative</a>
+        <a href="/become-a-member" class="btn btn-ghost">Become a Member</a>
       </div>
     </div>
   </section>
