@@ -22,6 +22,10 @@
   
   <!-- Styles -->
   <link rel="stylesheet" href="../styles/main.css">
+  <style>
+    /* The four steps sit 2 x 2 from 1024 to 1279 px, where the shared grid would leave 3 + 1. */
+    @media (min-width: 1024px) and (max-width: 1279px) { .card-grid--4 { grid-template-columns: repeat(2, 1fr); } }
+  </style>
 </head>
 <body class="is-loading">
   <!-- Source: refi-dao-os docs/network-resources/flows/03-become-a-network-member.md (L2). Edit the markdown first. -->
