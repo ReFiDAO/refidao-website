@@ -55,7 +55,7 @@
           </a>
           <div class="nav__dropdown">
             <a href="https://blog.refidao.com" target="_blank" class="nav__dropdown-link nav__dropdown-link--external">ReFi Blog</a>
-            <a href="https://podcast.refidao.com" target="_blank" class="nav__dropdown-link nav__dropdown-link--external">ReFi Podcast</a>
+            <a href="/media" class="nav__dropdown-link">ReFi Podcast</a>
           </div>
         </li>
         <li class="nav__item">
@@ -109,6 +109,43 @@
     </div>
   </header>
   
+  <!-- until:2026-12-16T23:59:59Z -->
+  <!-- TAKE PART: the Dec 9 call, the survey, the way in (refi-dao-os lane L6). Dated blocks drop themselves. -->
+  <section class="section" data-until="2026-12-16T23:59:59Z" style="background: var(--color-bg);" aria-labelledby="take-part-title">
+    <div class="container">
+      <div class="section-header section-header--left">
+        <h2 id="take-part-title" class="section-header__title">Take part</h2>
+      </div>
+      <div class="card-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));">
+        <!-- until:2026-12-09T18:00:00Z -->
+        <div class="glass-card" style="padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3);" data-until="2026-12-09T18:00:00Z">
+          <span class="pill-badge" style="align-self: flex-start;">Wed Dec 9 · 16:00 UTC</span>
+          <h3 style="font-family: var(--font-heading); font-size: var(--text-xl); margin: 0;">End-of-year community call</h3>
+          <p style="color: var(--color-text-muted); margin: 0;">What happened this year, what the nodes told us, how to join or start a node, and open space to hear from you. Online, and everyone's welcome.</p>
+          <div style="margin-top: auto; padding-top: var(--space-2);">
+            <a href="https://luma.com/qc0hv9de" target="_blank" rel="noopener" class="btn btn-primary">Save your spot ↗</a>
+          </div>
+        </div>
+        <!-- /until -->
+        <!-- until:2026-12-16T23:59:59Z -->
+        <div class="glass-card" style="padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3);" data-until="2026-12-16T23:59:59Z">
+          <span class="pill-badge pill-badge--green" style="align-self: flex-start;">Open until Wed Dec 16</span>
+          <h3 style="font-family: var(--font-heading); font-size: var(--text-xl); margin: 0;">The local node survey</h3>
+          <p style="color: var(--color-text-muted); margin: 0;">We're checking in with everyone in the local nodes: active, quiet or wound down, and anyone who'd like to start something where they live. About 8 minutes, or a voice note in any language.</p>
+          <div style="margin-top: auto; padding-top: var(--space-2);">
+            <a href="https://tally.so/r/GeKZpj" target="_blank" rel="noopener" class="btn btn-primary">Answer the survey ↗</a>
+          </div>
+        </div>
+        <!-- /until -->
+      </div>
+    </div>
+  </section>
+  <script>
+    // Hide dated blocks once their time has passed, between builds (scripts/build-main.js drops them at build time)
+    document.querySelectorAll('[data-until]').forEach(function (el) { if (Date.now() >= Date.parse(el.getAttribute('data-until'))) el.remove(); });
+  </script>
+  <!-- /until -->
+
   <!-- INTRODUCTION SECTION -->
   <section class="section section-lg" style="background: var(--color-bg-deep);">
     <div class="container">
@@ -144,7 +181,7 @@
       </div>
       
       <div class="card-grid">
-        <a href="https://refi-dao.notion.site/local-node-onboarding" target="_blank" class="glass-card glass-card--interactive resource-card" style="padding: var(--space-6); text-decoration: none; color: inherit;" data-animate>
+        <a href="/open-a-node" class="glass-card glass-card--interactive resource-card" style="padding: var(--space-6); text-decoration: none; color: inherit;" data-animate>
           <div class="resource-card__icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
@@ -153,13 +190,12 @@
           </div>
           <h3 class="resource-card__title">Start a Local Node</h3>
           <p class="resource-card__description">
-            Launch a place-based ReFi community in your local area. Connect with regenerative 
-            projects and build regenerative finance solutions for your region.
+            A ReFi local node is a place-based community working on regeneration where its people live, and part of a global network of nodes doing the same.
           </p>
-          <span class="resource-card__link">Learn More ↗</span>
+          <span class="resource-card__link">Learn more →</span>
         </a>
         
-        <a href="https://refi-dao.notion.site/Starting-a-ReFi-Network-Initiative-Onboarding-Guide-2aebf304370a81bb8fb7d80ca2257044" target="_blank" class="glass-card glass-card--interactive resource-card" style="padding: var(--space-6); text-decoration: none; color: inherit;" data-animate data-animate-delay="100">
+        <a href="/start-an-initiative" class="glass-card glass-card--interactive resource-card" style="padding: var(--space-6); text-decoration: none; color: inherit;" data-animate data-animate-delay="100">
           <div class="resource-card__icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
@@ -167,14 +203,12 @@
           </div>
           <h3 class="resource-card__title">Launch an Initiative</h3>
           <p class="resource-card__description">
-            Create an autonomous working group aligned with ReFi DAO's mission. Tackle specific 
-            challenges from education to tooling, operating with independence while contributing 
-            to the broader ecosystem.
+            A network initiative is work that serves the whole network rather than one place: a podcast, a framework, a shared tool, a research thread, a collaboration between nodes.
           </p>
-          <span class="resource-card__link">Learn More ↗</span>
+          <span class="resource-card__link">Learn more →</span>
         </a>
         
-        <div class="glass-card resource-card" style="padding: var(--space-6); display: flex; flex-direction: column;" data-animate data-animate-delay="200">
+        <a href="/become-a-member" class="glass-card glass-card--interactive resource-card" style="padding: var(--space-6); text-decoration: none; color: inherit;" data-animate data-animate-delay="200">
           <div class="resource-card__icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
@@ -183,12 +217,10 @@
           </div>
           <h3 class="resource-card__title">Become a Member</h3>
           <p class="resource-card__description">
-            Join as an individual contributor. Participate in community calls, contribute to 
-            projects, and help shape the future of regenerative finance.
+            Network members are the network's base: the people who carry its values and have a say in how it's run.
           </p>
-          <div style="margin-top: auto; padding-top: var(--space-4);">
-          </div>
-        </div>
+          <span class="resource-card__link">Learn more →</span>
+        </a>
       </div>
     </div>
   </section>
