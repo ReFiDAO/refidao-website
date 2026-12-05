@@ -151,10 +151,15 @@ htmlFiles.forEach(file => {
 
 // Create _redirects file for Netlify
 console.log('📝 Creating _redirects file...');
-const redirects = `# Clean URLs - serve HTML files without extension
+const redirects = `# The local nodes moved to https://nodes.refidao.com/ (refi-dao-os spec 2026-11-16-nodes-refidao-com C6)
+/local-nodes       https://nodes.refidao.com/  301!
+/local-nodes.html  https://nodes.refidao.com/  301!
+/network           https://nodes.refidao.com/  301!
+/network.html      https://nodes.refidao.com/  301!
+/network-v1.html   https://nodes.refidao.com/  301!
+
+# Clean URLs - serve HTML files without extension
 /about         /about.html         200
-/local-nodes   /local-nodes.html   200
-/network       /network.html       200
 /media         /media.html         200
 /initiatives   /initiatives.html   200
 /community     /initiatives.html   200
