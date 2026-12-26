@@ -89,6 +89,6 @@ Can temporary pop-up cities incubate the future of society?In this Bonus Episode
 
 ---
 
-*Last updated: 2026-12-26T12:02:52.554Z*
+*Last updated: 2026-12-26T21:10:52.695Z*
 
 [View all posts →](https://blog.refidao.com)
